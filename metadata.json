@@ -1,0 +1,5 @@
+{
+  "name": "Glow & Go Rotterdam",
+  "description": "Luxe en professionele schoonheidssalon in Rotterdam. 100% veganistisch en cruelty-free behandelingen.",
+  "requestFramePermissions": ["geolocation"]
+}
